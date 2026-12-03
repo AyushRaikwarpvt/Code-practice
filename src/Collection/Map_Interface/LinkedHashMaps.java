@@ -1,6 +1,6 @@
-package Collection;
+package Collection.Map_Interface;
 import java.util.LinkedHashMap;
-import java.util.List;
+
 public class LinkedHashMaps {
     public static void main(String[] args) {
         LinkedHashMap<Integer,String> List = new LinkedHashMap<>();

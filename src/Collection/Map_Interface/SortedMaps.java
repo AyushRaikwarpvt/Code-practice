@@ -1,4 +1,4 @@
-package Collection;
+package Collection.Map_Interface;
 
 import java.util.NavigableMap;
 import java.util.SortedMap;

@@ -1,4 +1,4 @@
-package Collection;
+package Collection.Map_Interface;
 
 import java.util.WeakHashMap;
 
