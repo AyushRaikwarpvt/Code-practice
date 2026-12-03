@@ -12,6 +12,7 @@ public class HashSet_Ex {
        Hs.add(null);
        Hs.add(null);
         System.out.println(Hs);
-
+        Hs.addFirst(12);
+        System.out.println(Hs.size());
     }
 }

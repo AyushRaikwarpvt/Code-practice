@@ -8,6 +8,7 @@ public class LinkedHashMaps {
         List.put(12 , "Varun");
         List.put(13 , "Dongesh");
         List.put(14 , "paplu");
-        List.forEach((key , val) -> System.out.println(key + " = " + val));
+//        List.putAll(3);
+        System.out.println(List);
     }
 }

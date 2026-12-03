@@ -61,8 +61,8 @@ package Collection.List_Interface;
 
 
 
-import java.util.ArrayList;
-import java.util.List;
+import java.util.*;
+
 public class ArrayLists {
 
     public static void main(String[] args) {
@@ -96,23 +96,13 @@ public class ArrayLists {
         System.out.println(Class_11_12);
 
 //        Code Practice
-        ArrayList<Integer> Rank =  new ArrayList<>(List.of(22,12,31,45));
+        ArrayList<Integer> Rank = new ArrayList<>(List.of(22, 12, 31, 45));
         Rank.add(45);
         System.out.println(Rank.get(0));
-        Rank.set(1,33);
+        Rank.set(1, 33);
         Rank.remove(2);
 //       \Much Mores Methods
-
-
-
-
-
-
-
 //        System.out.println(Cars_Names.size());
-
-
-
 
     }
 }

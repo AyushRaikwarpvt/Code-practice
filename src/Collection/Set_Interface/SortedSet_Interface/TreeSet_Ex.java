@@ -1,21 +1,4 @@
-//TreeSet ka use:
-//- Unique elements store karna.
-//- Automatically sorted data maintain karna.
-//- Minimum aur maximum element find karna.
-//- Kisi element se greater ya smaller element find karna.
-//- Range-based operations perform karna.
 
-//Basic methods
-
-//Method	Work
-//add()	Element add karta hai
-//remove()	Element delete karta hai
-//contains()	Element present hai ya nahi
-//first()	Smallest element
-//last()	Largest element
-//size()	Total elements
-//isEmpty()	Set empty hai ya nahi
-//clear()	All elements remove
 
 package Collection.Set_Interface.SortedSet_Interface;
 
@@ -31,5 +14,15 @@ public class TreeSet_Ex {
         System.out.println(set.last());
         System.out.println(set);
 
+
+        TreeSet<Integer> TS = new TreeSet<>(List.of(34,12,89,34,90,49,24,29,22));
+//      TS.add(Null);
+        System.out.println(TS.ceiling(23));
+        System.out.println(TS.floor(23));
+//      PollFirst(),PollLast(),High(),Lower()
+        System.out.println(TS.descendingSet());
+        System.out.println(TS.subSet(10,100));
+        System.out.println(TS.headSet(20));
+        System.out.println(TS.tailSet(20));
     }
 }
