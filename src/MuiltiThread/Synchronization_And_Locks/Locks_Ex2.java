@@ -67,7 +67,7 @@ class Atm {
         this.account = account;
     }
 
-r
+
     // WITHDRAW METHOD
     void Withdraw(int amount) {
 
